@@ -23,7 +23,7 @@ sonar-bank-demo/
 
 ## Requisitos
 
-- Java 17+
+- Java 17+.
 - Maven 3.8+
 - Cuenta en SonarCloud (gratuita para repositorios públicos)
 - Repositorio en GitHub
