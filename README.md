@@ -82,4 +82,4 @@ El reporte de cobertura de JaCoCo queda disponible en `target/site/jacoco/index.
 - Complejidad cognitiva
 - Code Smells
 - Duplicaciones
-- Bugs y vulnerabilidades potenciales
+- Bugs y vulnerabilidades potenciales 
